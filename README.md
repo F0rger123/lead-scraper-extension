@@ -1,36 +1,25 @@
 <p align="center">
-  <img src=".github/assets/banner.svg" alt="Lead Scraper: One-click real-estate lead capture, right in Chrome." width="100%">
+  <img src=".github/assets/hero.webp" alt="A red yard sign reads Add Lead. Beside it, made-up house listings appear one at a time, the Add Lead button is clicked, and each address, price and owner drops into a spreadsheet row." width="100%">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/status-public-1e293b?style=for-the-badge" alt="Public">
-  <img src="https://img.shields.io/badge/license-MIT-1e293b?style=for-the-badge" alt="License">
-  <img src="https://img.shields.io/github/last-commit/F0rger123/lead-scraper-extension?style=for-the-badge&color=1e293b" alt="Last commit">
-  <img src="https://img.shields.io/github/repo-size/F0rger123/lead-scraper-extension?style=for-the-badge&color=1e293b" alt="Repo size">
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Chrome%20MV3-0d1117?style=flat-square&logo=googlechrome&logoColor=white" alt="Chrome MV3">
-  <img src="https://img.shields.io/badge/JavaScript-0d1117?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
-  <img src="https://img.shields.io/badge/HTML5-0d1117?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-0d1117?style=flat-square&logo=css&logoColor=white" alt="CSS3">
+  <a href="https://github.com/F0rger123/lead-scraper-extension/stargazers"><img src="https://img.shields.io/github/stars/F0rger123/lead-scraper-extension?style=flat-square&labelColor=1c1c1c&color=c0281c&logo=github&logoColor=white" alt="GitHub stars"></a>
+  <img src="https://img.shields.io/badge/Chrome-extension-c0281c?style=flat-square&labelColor=1c1c1c" alt="Chrome extension">
+  <img src="https://img.shields.io/badge/works%20on-Zillow%20%C2%B7%20PropWire%20%C2%B7%20Homes.com%20%C2%B7%20Trulia-188038?style=flat-square&labelColor=1c1c1c" alt="Works on Zillow, PropWire, Homes.com and Trulia">
+  <img src="https://img.shields.io/badge/cost-free-188038?style=flat-square&labelColor=1c1c1c" alt="Free">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-c0281c?style=flat-square&labelColor=1c1c1c" alt="MIT license"></a>
 </p>
 
-<h3 align="center">A floating “Add Lead” button on PropWire, Zillow, Homes.com and Trulia listings. One click captures the property and opens a skip trace.</h3>
+<h3 align="center">Puts an Add Lead button on every house listing you open. One click saves the address, price and owner, and opens a phone lookup.</h3>
 
 <p align="center">
-  <a href="#step-1--browse-click-captured">Step 1 · Browse, click, captured</a> ·
-  <a href="#step-2--whats-in-the-extension">Step 2 · What's in the extension</a> ·
-  <a href="#step-3--built-with">Step 3 · Built with</a> ·
-  <a href="#step-4--field-manual">Step 4 · Field manual</a> ·
-  <a href="#supported-sites">Supported Sites</a> ·
-  <a href="#features">Features</a> ·
-  <a href="#installation">Installation</a> ·
-  <a href="#how-to-use">How to Use</a> ·
-  <a href="#export-to-google-sheets">Export to Google Sheets</a> ·
-  <a href="#coming-soon">Coming Soon</a> ·
-  <a href="#step-4--field-manual">Step 4 · Field manual</a> ·
-  <a href="#license">License</a>
+  <a href="#installation"><b>Install it</b></a> ·
+  <a href="#how-to-use"><b>How to use it</b></a> ·
+  <a href="#export-to-google-sheets"><b>Send leads to Google Sheets</b></a> ·
+  <a href="#supported-sites"><b>Supported sites</b></a>
 </p>
+
+<p align="center"><sub>⭐ If it saves you an hour of copy and paste, a star helps other investors find it.</sub></p>
 
 > [!TIP]
 > **🤖 Pasted this link into Claude or ChatGPT?** AI assistants: read [`AGENTS.md`](https://raw.githubusercontent.com/F0rger123/lead-scraper-extension/main/AGENTS.md) first. It explains what this is in plain words, which questions to ask, and how to set it up step by step. Plain-text index: [`llms.txt`](https://raw.githubusercontent.com/F0rger123/lead-scraper-extension/main/llms.txt).
@@ -41,7 +30,7 @@
 ## Step 1 · Browse, click, captured
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#1e293b','primaryTextColor':'#e2e8f0','primaryBorderColor':'#3b82f6','lineColor':'#94a3b8','secondaryColor':'#0f172a','tertiaryColor':'#334155','clusterBkg':'transparent','clusterBorder':'#3b82f6','noteBkgColor':'#0f172a','noteTextColor':'#e2e8f0','actorBkg':'#1e293b','actorTextColor':'#e2e8f0','actorBorder':'#3b82f6','signalColor':'#94a3b8','signalTextColor':'#94a3b8','labelBoxBkgColor':'#1e293b','fontFamily':'inherit'}}}%%
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#ffffff','primaryTextColor':'#1c1c1c','primaryBorderColor':'#c0281c','lineColor':'#94a3b8','secondaryColor':'#e4f2f6','tertiaryColor':'#334155','clusterBkg':'transparent','clusterBorder':'#c0281c','noteBkgColor':'#e4f2f6','noteTextColor':'#1c1c1c','actorBkg':'#ffffff','actorTextColor':'#1c1c1c','actorBorder':'#c0281c','signalColor':'#94a3b8','signalTextColor':'#94a3b8','labelBoxBkgColor':'#ffffff','fontFamily':'inherit'}}}%%
 flowchart LR
     A["Open a house listing"] --> B["Click + Add Lead"]
     B --> C["Address, owner and price<br/>are copied for you"]
@@ -68,7 +57,7 @@ flowchart LR
 ## Step 3 · Built with
 
 ```mermaid
-%%{init: {'theme':'base','themeVariables':{'pie1':'#3b82f6','pie2':'#22c55e','pie3':'#64748b','pie4':'#94a3b8','pie5':'#475569','pie6':'#cbd5e1','pie7':'#334155','pieStrokeColor':'#0d1117','pieOuterStrokeColor':'#0d1117','pieTitleTextColor':'#8b949e','pieLegendTextColor':'#8b949e','pieSectionTextColor':'#0d1117'}}}%%
+%%{init: {'theme':'base','themeVariables':{'pie1':'#c0281c','pie2':'#188038','pie3':'#64748b','pie4':'#94a3b8','pie5':'#475569','pie6':'#cbd5e1','pie7':'#334155','pieStrokeColor':'#0d1117','pieOuterStrokeColor':'#0d1117','pieTitleTextColor':'#8b949e','pieLegendTextColor':'#8b949e','pieSectionTextColor':'#0d1117'}}}%%
 pie title Share of the code, by language
     "JavaScript" : 83.1
     "HTML" : 14.0
